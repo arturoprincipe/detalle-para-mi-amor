@@ -1,0 +1,112 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:#000;
+    font-family:'Segoe UI',sans-serif;
+}
+
+#galaxy{
+    position:fixed;
+    inset:0;
+    background:radial-gradient(circle,#1a0033 0%,#000 70%);
+}
+
+.btn{
+    padding:10px 22px;
+    border-radius:25px;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+    text-transform:uppercase;
+}
+.btn-blue{background:#00d2ff;color:#fff;box-shadow:0 0 15px #00d2ff}
+.btn-pink{background:#ff007f;color:#fff;box-shadow:0 0 15px #ff007f;margin-top:20px}
+.btn:hover{transform:scale(1.1)}
+
+#controls{position:absolute;top:15px;right:15px;z-index:50}
+
+/* 🎁 Caja */
+#surprise-box-container{
+    position:absolute;
+    top:50%;left:50%;
+    transform:translate(-50%,-50%);
+    z-index:20;
+    text-align:center;
+    cursor:pointer;
+}
+#box-img{width:200px;animation:bounce 2s infinite}
+.tap-text{color:#fff;margin-top:10px}
+
+@keyframes bounce{
+    0%,100%{transform:translateY(0)}
+    50%{transform:translateY(-20px)}
+}
+
+/* 💌 Mensaje */
+#messages-container{
+    position:absolute;
+    top:50%;left:50%;
+    transform:translate(-50%,-50%);
+    display:none;
+    z-index:30;
+    width:90%;
+    max-width:600px;
+}
+.message-card{
+    background:rgba(0,0,0,.85);
+    padding:30px;
+    border-radius:20px;
+    border:2px solid #ff007f;
+    box-shadow:0 0 25px #ff007f;
+    color:#fff;
+    text-align:center;
+}
+.typing-text{
+    margin-top:20px;
+    font-size:1.2rem;
+    white-space:pre-wrap;
+}
+
+/* 📸 Foto ampliada */
+#photo-viewer{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.85);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:100;
+}
+#photo-viewer img{
+    max-width:85%;
+    max-height:85%;
+    border-radius:20px;
+    box-shadow:0 0 40px #ff007f;
+    animation:zoom .4s,latido 2s infinite;
+}
+
+@keyframes zoom{
+    from{transform:scale(.6);opacity:0}
+    to{transform:scale(1);opacity:1}
+}
+@keyframes latido{
+    0%,100%{transform:scale(1)}
+    50%{transform:scale(1.05)}
+}
+
+/* ✨ Brillos caja */
+.sparkle{
+    position:absolute;
+    color:#fff;
+    font-size:12px;
+    animation:sparkleFade 1.5s forwards;
+    text-shadow:0 0 8px #ffb3ff;
+}
+@keyframes sparkleFade{
+    0%{opacity:0;transform:scale(.5)}
+    20%{opacity:1}
+    100%{opacity:0;transform:scale(1.3)}
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuestra Galaxia ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="musica-fondo" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<canvas id="galaxy"></canvas>
+
+<div id="controls">
+    <button id="btn-regresar" class="btn btn-blue" style="display:none;">Regresar</button>
+</div>
+
+<div id="surprise-box-container">
+    <img id="box-img" src="caja_cerrada.png">
+    <p class="tap-text">Toca para abrir tu sorpresa 💝</p>
+</div>
+
+<div id="messages-container">
+    <div class="message-card">
+        <h1>Para Ti ❤️</h1>
+        <div id="text-sequence" class="typing-text"></div>
+        <button id="btn-next" class="btn btn-pink" style="display:none;">
+            Ver nuestra galaxia ✨
+        </button>
+    </div>
+</div>
+
+<div id="photo-viewer">
+    <img id="photo-large">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
